@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>IC5’27 | International Conference on Cognitive Computing and Contextual Cybernetics</title>
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<meta content="IC5’27" name="title"/>
+<meta content="IC5’27 — International Conference on Cognitive Computing and Contextual Cybernetics" name="conference"/>
+<meta content="IC5’27 Conference" name="IC5’27"/>
+<meta content="IC5’27 Conference" name="IC5’27"/>
+<meta content="IC5’27 — International Conference on Cognitive Computing and Contextual Cybernetics" name="conference"/>
+<meta content="IC5’27 Conference" name="IC5’27"/>
+<meta content="IC5’27 Conference" name="IC5’27"/>
+<meta content="International Conference on Cognitive Computing and Contextual Cybernetics (IC5’27), 20–21 February 2027, Hybrid Mode, Hi-Tech Institute of Engineering &amp; Technology, Ghaziabad and NGF College of Engineering and Technology, Palwal, India." name="description"/>
+<meta content="DevTeam" name="author"/>
+<meta content="IC5’27, International Conference on Cognitive Computing and Contextual Cybernetics, Cognitive Computing, Contextual Cybernetics, Artificial Intelligence, Cybernetics, Hi-Tech Ghaziabad, NGFCET Palwal" name="keywords"/>
+<link href="favicon.png" rel="icon" type="image/x-icon"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<script src="js/js/jquery-1.9.1.min.js" type="text/javascript"></script>
+<script src="js/js/bootstrap.min.js" type="text/javascript"></script>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#063852',
+                        secondary: '#CB0000',
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer components {
+            .btn-primary {
+                @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded transition duration-300;
+            }
+            .nav-link {
+                @apply text-gray-200 hover:text-white px-3 py-2 rounded-md text-sm font-medium;
+            }
+            .nav-link.active {
+                @apply bg-gray-900 text-white;
+            }
+            .dropdown {
+                @apply relative inline-block;
+            }
+            .dropdown-content {
+                @apply hidden absolute z-10 bg-gray-800 min-w-[200px] py-2 rounded-md shadow-lg;
+            }
+            .dropdown:hover .dropdown-content {
+                @apply block;
+            }
+            .mobile-menu {
+                @apply transition-all duration-300 ease-in-out;
+            }
+            }
+        </style>
+<link href="css/agis-modern-theme.css" rel="stylesheet"/>
+<style id="AGIS_UNIFIED_FOOTER_STYLES">
+html, body { min-height: 100%; }
+body.agis-footer-page {
+    min-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+body.agis-footer-page > footer,
+body.agis-footer-page > .footer_bottom {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+    flex-shrink: 0 !important;
+}
+body.agis-footer-page > footer {
+    margin-top: auto !important;
+    align-self: stretch !important;
+}
+body.agis-footer-page > .footer_bottom {
+    margin-top: 0 !important;
+    align-self: stretch !important;
+}
+body.agis-footer-page > footer > div {
+    box-sizing: border-box;
+}
+body.agis-footer-page > .footer_bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+@media (max-width: 640px) {
+    body.agis-footer-page > footer > div,
+    body.agis-footer-page > .footer_bottom .container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    body.agis-footer-page > .footer_bottom .container {
+        justify-content: center;
+        text-align: center;
+    }
+}
+</style>
+<link rel="stylesheet" href="css/ic5-visual-refresh.css">
+</head>
+<body class="bg-gray-50">
+<!-- Header -->
+<header class="aurora-bg text-white border-b border-white/10 relative overflow-hidden">
+<div class="site-header-inner max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="site-header-row flex flex-col lg:flex-row items-center justify-between gap-5 pb-0">
+<!-- Left Section: University and accreditation logos -->
+<div aria-label="University and accreditation logos" class="logo-stack logo-stack-left">
+<a aria-label="Hi-Tech website" class="logo-tile" href="https://hiet.org" rel="noopener noreferrer" target="_blank">
+<img alt="Hi-Tech Logo" class="logo-tile-image" decoding="async" src="upimg/Hi-Tech.png"/>
+</a>
+<a aria-label="NGF website" class="logo-tile" href="https://ngfcet.com" rel="noopener noreferrer" target="_blank">
+<img alt="NGF Logo" class="logo-tile-image" decoding="async" src="upimg/NGF-logo.png"/>
+</a>
+<a aria-label="AICTE website" class="logo-tile" href="https://aicte.gov.in" rel="noopener noreferrer" target="_blank">
+<img alt="AICTE Logo" class="logo-tile-image" decoding="async" src="upimg/Aicte.png"/>
+</a>
+</div>
+<!-- Center Section: Conference Details -->
+<div class="text-center flex-1 px-6">
+<h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-3">
+              IC5’27
+</h1>
+<p class="text-sky-100 text-xl sm:text-2xl leading-tight font-medium mb-3">
+              International Conference on Cognitive Computing and Contextual Cybernetics
+</p>
+<p class="text-sky-100 text-xl sm:text-2xl leading-tight font-medium mb-3">
+              20–21 February 2027 | Hybrid Mode 
+</p>
+<p class="text-sky-100 font-bold text-2xl">
+              Hi-Tech Institute of Engineering & Technology, Ghaziabad,
+              <br> in collaboration with 
+              <br> NGF College of Engineering and Technology, Palwal 
+</p>
+</div>
+<!-- Right Section: Conference, publisher, and indexing logos -->
+<div aria-label="Conference and publishing partner logos" class="logo-stack logo-stack-right">
+<a aria-label="IC5’27 Conference Logo" class="logo-tile" href="index.html">
+<img alt="IC5’27 Conference Logo" class="logo-tile-image" decoding="async" src="IC5-27-Logo.png"/>
+</a>
+<div aria-label="COPAL Publishing" class="logo-tile">
+<a aria-label="COPAL Publishing Logo" class="logo-tile" href="https://aicte.gov.in" rel="noopener noreferrer" target="_blank">
+<img alt="COPAL Publishing Logo" class="logo-tile-image" decoding="async" src="COPAL_PUBLISHING_Logo.avif"/>
+</a>
+</div>
+<div aria-label="Indexed by Scopus" class="logo-tile logo-tile-scopus"><span class="scopus-label">Indexed by</span><img alt="Scopus logo" class="logo-tile-image" decoding="async" src="scopus-logo.svg"/></div> </div>
+</div>
+</div>
+</header>
+<!-- <br> -->
+<!-- Navigation Bar -->
+<nav class="nav-glass sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4">
+<div class="flex items-center justify-between h-16">
+<!-- Desktop Menu -->
+<div class="hidden lg:flex lg:items-center lg:space-x-1">
+<a class="nav-link text-base" href="index.html">Home</a>
+<!-- Committee direct link -->
+<a class="nav-link text-base" href="comm-organizing.html">Committee</a>
+<a class="nav-link text-base" href="track-page.html">Tracks</a>
+<a class="nav-link text-base" href="dates.html">Important Dates</a>
+<a class="nav-link text-base" href="papers-sub.html">Paper Submission</a><a class="nav-link active text-base" href="register-page.html">Registration</a><div class="dropdown group">
+<button class="nav-link flex items-center text-base">
+                Program Schedule
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<div class="dropdown-content opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+<button class="block px-4 py-2 text-sm text-gray-200 hover:bg-white/10 hover:text-white transition-colors text-base" type="button">Tentative Program/Presentation Schedule</button>
+<button class="block px-4 py-2 text-sm text-gray-200 hover:bg-white/10 hover:text-white transition-colors text-base" type="button">Final Program/Presentation Schedule</button>
+</div>
+</div><a class="nav-link text-base" href="cmt.html">CMT</a>
+<a class="nav-link text-base" href="speaker-keynote.html">Keynote Speaker</a>
+<a class="nav-link text-base" href="contact.html">Contact Us</a>
+</div>
+<!-- Mobile Menu Button -->
+<div class="lg:hidden">
+<button class="mobile-menu-button inline-flex items-center justify-center p-2 rounded-md text-gray-200 hover:text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white transition-colors" type="button">
+<span class="sr-only">Open main menu</span>
+<svg class="block h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="lg:hidden hidden mobile-menu nav-glass-solid">
+<div class="px-2 pt-2 pb-3 space-y-1">
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200" href="index.html">Home</a>
+<!-- Mobile Committee direct link -->
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="comm-organizing.html">Committee</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="track-page.html">Tracks</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="dates.html">Important Dates</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="papers-sub.html">Paper Submission</a><a class="block px-3 py-2 rounded-md text-base font-medium text-white mob-active hover:bg-white/10 hover:text-white transition-colors" href="register-page.html">Registration</a><div class="relative">
+<button class="mobile-dropdown-button w-full text-left px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors">
+              Program Schedule
+            </button>
+<div class="mobile-dropdown-content hidden pl-4 space-y-1">
+<button class="block px-3 py-2 rounded-md text-sm text-gray-300 hover:bg-white/10 hover:text-white transition-colors" type="button">Tentative Program/Presentation Schedule</button>
+<button class="block px-3 py-2 rounded-md text-sm text-gray-300 hover:bg-white/10 hover:text-white transition-colors" type="button">Final Program/Presentation Schedule</button>
+</div>
+</div><a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="cmt.html">CMT</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="speaker-keynote.html">Keynote Speaker</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="contact.html">Contact Us</a>
+</div>
+</div>
+</nav>
+<script>
+        document.getElementById("menu-btn").addEventListener("click", function () {
+            document.getElementById("menu").classList.toggle("hidden");
+        });
+    </script>
+<!-- <MARQUEE behavior="alternate"
+            style="color: red; font-weight: bold;font-size: 20px; font-size: 20px;font-family: " the times new roman"; ">&nbsp; &nbsp; &nbsp; Notification of Paper Acceptance is under Process &nbsp;|&nbsp; 
+          <a href=" doc/" target="_blank" style=" font-weight: bold;">Conference Schedule</a>
+            &nbsp; | &nbsp; <a href="doc/Accommodation.pdf" style=" font-weight: bold;">Hotels and Campus Accommodation
+                for Authors &nbsp; |&nbsp; <a href="speaker-keynote.html" style="color:red;">Keynote Speaker</a>&nbsp;
+                &nbsp; &nbsp;
+        </MARQUEE> -->
+<!-- <marquee behavior="alternate"
+        style="color: red; font-weight: bold;font-size: 20px; font-size: 20px;font-family: 'Times New Roman', Times, serif;">
+        &nbsp; &nbsp; &nbsp; <a href="https://cmt3.research.microsoft.com/GTSS2025" style="color: blue;" target="_blank"
+            rel="noopener noreferrer">Paper
+            Submission Link is Live</a> &nbsp;
+        <<a href="#" target="_blank" style=" color: red; font-weight: bold;">Conference
+                Schedule(TBA) </a> -->
+<!-- &nbsp; | &nbsp; <a href="speaker-keynote.html" style="color:blue;">Keynote Speaker
+                (TBA)</a>&nbsp; -->
+<!-- &nbsp;|&nbsp;<a href="#" style="color:blue;">Conference Brochure</a>&nbsp; -->
+<!-- <a href="#" data-toggle="modal" data-target="#flipFlop">
+                <img id="ContentPlaceHolder2_ContentPlaceHolder3_GridView1_Image1_3" src="upimg/new.gif"> Date Extension
+                Notice
+            </a> -->
+<!-- <a href="doc/Accommodation.pdf" style=" font-weight: bold;">Hotels and Campus Accommodation
+                for Authors &nbsp; |&nbsp; -->
+<!-- </marquee>
+
+    <div class="bg-blue-100 overflow-hidden shadow">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex flex-wrap items-center justify-center text-blue-700">
+                <a href="https://cmt3.research.microsoft.com/GTSS2025" class="mx-2 font-semibold hover:text-blue-900"
+                    target="_blank" rel="noopener noreferrer">
+                    Paper Submission Link is Live
+                </a>
+                <span class="mx-2 text-blue-400">|</span>
+                <a href="#" class="mx-2 font-semibold hover:text-blue-900">
+                    Conference Brochure
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-red-100 overflow-hidden shadow mb-6">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex flex-wrap items-center justify-center text-red-700">
+                <span class="mr-2 font-semibold">Our Sponsors</span>
+                <a href="http://www.GTSS-2026up.org/" target="_blank" class="mx-2 hover:opacity-75 transition-opacity">
+                    <img src="upimg/nirf-logo.png" alt="IC5’27 UP" class="h-8">
+                </a>
+            </div>
+        </div>
+    </div> --
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Hero Section -->
+<div class="text-center mb-16">
+<h1 class="text-4xl font-extrabold text-primary mb-4">Registration</h1>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">Registration information for IC5’27 will be updated here.</p>
+<div class="flex justify-center mt-6">
+<div class="h-1 w-24 bg-primary rounded-full"></div>
+</div>
+</div>
+<!-- Registration Process Steps -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+<div class="bg-white rounded-lg shadow-lg p-6 text-center hover:shadow-xl transition-shadow">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-xl font-bold">1</span>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-2">Select Category</h3>
+<p class="text-gray-600">Choose your registration category based on your membership status and role</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center hover:shadow-xl transition-shadow">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-xl font-bold">2</span>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-2">Complete Payment</h3>
+<p class="text-gray-600">Make the payment using the provided bank details or online payment options</p>
+</div>
+<div class="bg-white rounded-lg shadow-lg p-6 text-center hover:shadow-xl transition-shadow">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-xl font-bold">3</span>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-2">Submit Documents</h3>
+<p class="text-gray-600">Upload required documents and complete the registration process</p>
+</div>
+</div>
+<!-- Registration Fees Section -->
+<section class="registration-fees-card bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden mb-16">
+<div class="px-6 sm:px-8 pt-7 pb-5">
+<h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 flex items-center gap-3">
+<span aria-hidden="true">💰</span>
+<span>Registration Fees</span>
+</h2>
+<div class="h-0.5 bg-blue-600 w-full mt-5"></div>
+</div>
+<div class="px-6 sm:px-8 pb-8 space-y-8">
+<!-- Indian Authors -->
+<div class="overflow-hidden rounded-xl">
+<h3 class="text-xl font-bold text-slate-900 px-5 py-4 bg-slate-50">Indian Authors</h3>
+<div class="overflow-x-auto">
+<table class="min-w-full border-collapse">
+<thead>
+<tr class="bg-slate-50 border-b border-slate-200">
+<th class="px-5 py-4 text-left text-base font-semibold text-slate-800" scope="col">Category</th>
+<th class="px-5 py-4 text-left text-base font-semibold text-slate-800" scope="col">Registration Fee (INR)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-200">
+<tr class="bg-white hover:bg-blue-50/50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">Academicians/Research Scholars/Students</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">₹8,000 + 18% GST = ₹9,440</td>
+</tr>
+<tr class="bg-sky-50 hover:bg-blue-50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">UG/PG Scholars</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">₹7,500 + 18% GST = ₹8,850</td>
+</tr>
+<tr class="bg-white hover:bg-blue-50/50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">Co-Author/Attendee</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">₹3,000 + 18% GST = ₹3,540</td>
+</tr>
+<tr class="bg-sky-50 hover:bg-blue-50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">Corporate Sectors/Others</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">₹9,000 + 18% GST = ₹10,620</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Foreign Authors -->
+<div class="overflow-hidden rounded-xl">
+<h3 class="text-xl font-bold text-slate-900 px-5 py-4 bg-slate-50">Foreign Authors</h3>
+<div class="overflow-x-auto">
+<table class="min-w-full border-collapse">
+<thead>
+<tr class="bg-slate-50 border-b border-slate-200">
+<th class="px-5 py-4 text-left text-base font-semibold text-slate-800" scope="col">Category</th>
+<th class="px-5 py-4 text-left text-base font-semibold text-slate-800" scope="col">Registration Fee (USD)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-200">
+<tr class="bg-white hover:bg-blue-50/50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">Academicians/Research Scholars/Students</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">$200</td>
+</tr>
+<tr class="bg-sky-50 hover:bg-blue-50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">UG/PG Scholars</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">$150</td>
+</tr>
+<tr class="bg-white hover:bg-blue-50/50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">Co-Author/Attendee</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">$100</td>
+</tr>
+<tr class="bg-sky-50 hover:bg-blue-50 transition-colors">
+<td class="px-5 py-4 text-base text-slate-800">Corporate Sectors/Others</td>
+<td class="px-5 py-4 text-base font-semibold text-blue-600 whitespace-nowrap">$250</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Bank Account Details -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden mb-16">
+<div class="bg-primary text-white p-6">
+<h2 class="text-2xl font-bold">Bank Account Details</h2>
+<p class="text-gray-200 mt-2">Payment details for IC5’27 will be announced shortly</p>
+</div>
+<div class="p-6">
+<p class="text-gray-700 text-lg">The bank account details for registration payment will be published here by the organizers. For queries, please write to <a class="text-blue-600 underline" href="mailto:icdetgt@hietgroup.org">icdetgt@hietgroup.org</a>.</p>
+</div>
+</div>
+<!-- Required Documents -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden mb-16">
+<div class="bg-primary text-white p-6">
+<h2 class="text-2xl font-bold">Required Documents</h2>
+<p class="text-gray-200 mt-2">Download and submit the following documents</p>
+</div>
+<div class="p-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<a class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors" href="#">
+<svg class="h-6 w-6 text-primary mr-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+</path>
+</svg>
+<span class="text-gray-900">Registration Form</span>
+</a>
+<a class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors" href="#">
+<svg class="h-6 w-6 text-primary mr-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+</path>
+</svg>
+<span class="text-gray-900">Copyright Form</span>
+</a>
+<a class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors" href="#">
+<svg class="h-6 w-6 text-primary mr-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+</path>
+</svg>
+<span class="text-gray-900">IC5’27 Paper Template</span>
+</a>
+</div>
+<div class="space-y-4">
+<a class="flex items-center p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors" href="#">
+<svg class="h-6 w-6 text-primary mr-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+</path>
+</svg>
+<span class="text-gray-900">Online Google Registration Form</span>
+</a>
+<!-- here i can add snything -->
+</div>
+</div>
+</div>
+</div>
+<!-- Guidelines -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden mb-16">
+<div class="bg-primary text-white p-6">
+<h2 class="text-2xl font-bold">Registration Guidelines</h2>
+<p class="text-gray-200 mt-2">Important information for all participants</p>
+</div>
+
+<p class="text-gray-700 leading-relaxed mb-4">Registration fee categories and amounts will be announced by the conference organizers.</p><p class="text-gray-700 leading-relaxed mb-4">Payment methods, official bank account details, required documents, and registration procedures will be published on this page when confirmed.</p><p class="text-gray-700 leading-relaxed mb-4">Participants should refer to the official IC5’27 website for the latest registration instructions before making any payment.</p></div>
+<!-- Camera Ready Paper Guidelines --
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-16">
+            <div class="bg-primary text-white p-6">
+                <h2 class="text-2xl font-bold">Camera Ready Paper Guidelines</h2>
+                <p class="text-gray-200 mt-2">Follow these guidelines for paper submission</p>
+            </div>
+            <div class="p-6">
+                <div class="prose prose-sm max-w-none">
+                    <ol class="list-decimal pl-5 space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-gray-700">The manuscript must follow the IC5’27 double-column standard
+                                format upto 6 pages.</span>
+                        </li>
+                       
+                        <li class="flex items-start">
+                            <span class="text-gray-700">The total number of pages should not exceed eight (including
+                                extra pages).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-700">Prepare Camera Ready Paper in doc. Add following HEADER for the
+                                conference name with TOP Center Aligned plain text 11 point font "IC5’27
+                                International
+                                Conference On Electrical And Electronics Engineering"</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-700">The format of the manuscript should be check by PDF eXpress as
+                                follows:</span>
+                            <ul class="list-disc pl-5 mt-2">
+                                <li class="flex items-start">
+                                    <span class="text-gray-700">Log in to the IC5’27 PDF eXpress™ site: <a
+                                            href="https:///"
+                                            class="text-blue-600 hover:text-blue-800">https:///</a></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-gray-700">First-time users should:</span>
+                                    <ul class="list-disc pl-5 mt-1">
+                                        <li class="flex items-start">
+                                            <span class="text-gray-700">Select the "New Users - Click Here" link</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="text-gray-700">Enter the following:</span>
+                                            <ul class="list-disc pl-5 mt-1">
+                                                <li class="flex items-start">
+                                                    <span class="text-gray-700">XXXXX for the Conference ID</span>
+                                                </li>
+                                                <li class="flex items-start">
+                                                    <span class="text-gray-700">Your email address</span>
+                                                </li>
+                                                <li class="flex items-start">
+                                                    <span class="text-gray-700">A password</span>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Important Note -->
+<div class="bg-red-50 border-l-4 border-red-400 p-6 mb-16">
+<div class="flex">
+<div class="flex-shrink-0">
+<svg class="h-5 w-5 text-red-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+</path>
+</svg>
+</div>
+<div class="ml-3">
+<p class="text-sm text-red-700">
+<strong>Important Note:</strong> Your paper will be excluded from the proceeding if plagiarized
+                        content is reported even after submission of final proceedings (camera ready copies) to
+                        IC5’27. Conference organizers are not responsible for the technical quality of accepted
+                        papers
+                        on the basis of reviews obtained. No registration fee will be refunded in such cases.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-8">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-400 text-sm">Copyright © IC5’27. All Rights Reserved</p>
+<p class="text-gray-400 text-sm mt-4 md:mt-0">Designed and Developed by IC5’27 Organizing Team</p>
+</div>
+</div>
+</footer>
+<script src="js/timer.js" type="text/javascript"></script>
+<script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function () {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+<script id="AGIS_PAGE_ACTIVE_LINKS">
+(function(){
+  var current=(location.pathname.split('/').pop()||'index.html').split('?')[0];
+  document.querySelectorAll('nav a.nav-link, nav .mobile-menu a').forEach(function(a){
+    var href=(a.getAttribute('href')||'').split('#')[0].split('?')[0];
+    if(href===current){a.classList.add('active');a.setAttribute('aria-current','page');}
+    else {a.classList.remove('active');a.removeAttribute('aria-current');}
+  });
+})();
+</script>
+<script id="AGIS_UNIFIED_FOOTER_LAYOUT">
+(function () {
+    document.body.classList.add('agis-footer-page');
+    var footer = document.querySelector('footer');
+    var footerBottom = document.querySelector('.footer_bottom');
+
+    // Move the footer outside constrained page-content wrappers.
+    // This keeps its background full-width and lets it sit at the viewport
+    // bottom on short pages without using fixed positioning.
+    if (footer) document.body.appendChild(footer);
+    if (footerBottom) document.body.appendChild(footerBottom);
+})();
+</script>
+</body>
+</html>

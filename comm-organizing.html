@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>IC5’27 | International Conference on Cognitive Computing and Contextual Cybernetics</title>
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<meta content="IC5’27" name="title"/>
+<meta content="IC5’27 — International Conference on Cognitive Computing and Contextual Cybernetics" name="conference"/>
+<meta content="COPAL Publishing Conference" name="IC5’27"/>
+<meta content="COPAL Publishing Conference" name="IC5’27"/>
+<meta content="IC5’27 — International Conference on Cognitive Computing and Contextual Cybernetics" name="conference"/>
+<meta content="COPAL Publishing Conference" name="COPAL Publishing"/>
+<meta content="COPAL Publishing Conference" name="IC5’27"/>
+<meta content="International Conference on Cognitive Computing and Contextual Cybernetics (IC5’27), 20–21 February 2027, Hybrid Mode, Hi-Tech Institute of Engineering &amp; Technology, Ghaziabad and NGF College of Engineering and Technology, Palwal, India." name="description"/>
+<meta content="Ajit Kumar Yadav" name="author"/>
+<meta content="IC5’27, International Conference on Cognitive Computing and Contextual Cybernetics, Cognitive Computing, Contextual Cybernetics, Artificial Intelligence, Cybernetics, Hi-Tech Ghaziabad, NGFCET Palwal" name="keywords"/>
+<link href="favicon.png" rel="icon" type="image/x-icon"/>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<script src="js/js/jquery-1.9.1.min.js" type="text/javascript"></script>
+<script src="js/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#063852',
+                        secondary: '#CB0000',
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer components {
+                .btn-primary {
+                    @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded transition duration-300;
+                }
+                .nav-link {
+                    @apply text-gray-200 hover:text-white px-3 py-2 rounded-md text-sm font-medium;
+                }
+                .nav-link.active {
+                    @apply bg-gray-900 text-white;
+                }
+                .dropdown {
+                    @apply relative inline-block;
+                }
+                .dropdown-content {
+                    @apply hidden absolute z-10 bg-gray-800 min-w-[200px] py-2 rounded-md shadow-lg;
+                }
+                .dropdown:hover .dropdown-content {
+                    @apply block;
+                }
+                .carousel-item {
+                    @apply hidden opacity-0 transition-opacity duration-500 relative h-full w-full;
+                }
+                .carousel-item.active {
+                    @apply block opacity-100;
+                }
+                .carousel-item img {
+                    @apply w-full h-full;
+                }
+                .indicator-active {
+                    @apply bg-white bg-opacity-100;
+                }
+                .mobile-menu {
+                    @apply transition-all duration-300 ease-in-out;
+                }
+                }
+            </style>
+<link href="css/agis-modern-theme.css" rel="stylesheet"/>
+<style id="AGIS_UNIFIED_FOOTER_STYLES">
+html, body { min-height: 100%; }
+body.agis-footer-page {
+    min-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+body.agis-footer-page > footer,
+body.agis-footer-page > .footer_bottom {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+    flex-shrink: 0 !important;
+}
+body.agis-footer-page > footer {
+    margin-top: auto !important;
+    align-self: stretch !important;
+}
+body.agis-footer-page > .footer_bottom {
+    margin-top: 0 !important;
+    align-self: stretch !important;
+}
+body.agis-footer-page > footer > div {
+    box-sizing: border-box;
+}
+body.agis-footer-page > .footer_bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+@media (max-width: 640px) {
+    body.agis-footer-page > footer > div,
+    body.agis-footer-page > .footer_bottom .container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    body.agis-footer-page > .footer_bottom .container {
+        justify-content: center;
+        text-align: center;
+    }
+}
+</style>
+<link rel="stylesheet" href="css/ic5-visual-refresh.css">
+</head>
+<body>
+<header class="aurora-bg text-white border-b border-white/10 relative overflow-hidden">
+<div class="site-header-inner max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="site-header-row flex flex-col lg:flex-row items-center justify-between gap-5 pb-0">
+<!-- Left Section: University and accreditation logos -->
+<div aria-label="University and accreditation logos" class="logo-stack logo-stack-left">
+<a aria-label="Hi-Tech website" class="logo-tile" href="https://hiet.org" rel="noopener noreferrer" target="_blank">
+<img alt="Hi-Tech Logo" class="logo-tile-image" decoding="async" src="upimg/Hi-Tech.png"/>
+</a>
+<a aria-label="NGF website" class="logo-tile" href="https://ngfcet.com" rel="noopener noreferrer" target="_blank">
+<img alt="NGF Logo" class="logo-tile-image" decoding="async" src="upimg/NGF-logo.png"/>
+</a>
+<a aria-label="AICTE website" class="logo-tile" href="https://aicte.gov.in" rel="noopener noreferrer" target="_blank">
+<img alt="AICTE Logo" class="logo-tile-image" decoding="async" src="upimg/Aicte.png"/>
+</a>
+</div>
+<!-- Center Section: Conference Details -->
+<div class="text-center flex-1 px-6">
+<h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-3">
+              IC5’27
+</h1>
+<p class="text-sky-100 text-xl sm:text-2xl leading-tight font-medium mb-3">
+              International Conference on Cognitive Computing and Contextual Cybernetics
+</p>
+<p class="text-sky-100 text-xl sm:text-2xl leading-tight font-medium mb-3">
+              20–21 February 2027 | Hybrid Mode 
+</p>
+<p class="text-sky-100 font-bold text-2xl">
+              Hi-Tech Institute of Engineering & Technology, Ghaziabad,
+              <br> in collaboration with 
+              <br> NGF College of Engineering and Technology, Palwal 
+</p>
+</div>
+<!-- Right Section: Conference, publisher, and indexing logos -->
+<div aria-label="Conference and publishing partner logos" class="logo-stack logo-stack-right">
+<a aria-label="IC5’27 Conference Logo" class="logo-tile" href="index.html">
+<img alt="IC5’27 Conference Logo" class="logo-tile-image" decoding="async" src="IC5-27-Logo.png"/>
+</a>
+<div aria-label="COPAL Publishing" class="logo-tile">
+<a aria-label="COPAL Publishing Logo" class="logo-tile" href="https://aicte.gov.in" rel="noopener noreferrer" target="_blank">
+<img alt="COPAL Publishing Logo" class="logo-tile-image" decoding="async" src="COPAL_PUBLISHING_Logo.avif"/>
+</a>
+</div>
+<div aria-label="Indexed by Scopus" class="logo-tile logo-tile-scopus"><span class="scopus-label">Indexed by</span><img alt="Scopus logo" class="logo-tile-image" decoding="async" src="scopus-logo.svg"/></div> </div>
+</div>
+</div>
+</header>
+<!-- <br> -->
+<!-- Navigation Bar -->
+<nav class="nav-glass sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4">
+<div class="flex items-center justify-between h-16">
+<!-- Desktop Menu -->
+<div class="hidden lg:flex lg:items-center lg:space-x-1">
+<a class="nav-link text-base" href="index.html">Home</a>
+<!-- Committee direct link -->
+<a class="nav-link active text-base" href="comm-organizing.html">Committee</a>
+<a class="nav-link text-base" href="track-page.html">Tracks</a>
+<a class="nav-link text-base" href="dates.html">Important Dates</a>
+<a class="nav-link text-base" href="papers-sub.html">Paper Submission</a><a class="nav-link text-base" href="register-page.html">Registration</a><div class="dropdown group">
+<button class="nav-link flex items-center text-base">
+                Program Schedule
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<div class="dropdown-content opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+<button class="block px-4 py-2 text-sm text-gray-200 hover:bg-white/10 hover:text-white transition-colors text-base" type="button">Tentative Program/Presentation Schedule</button>
+<button class="block px-4 py-2 text-sm text-gray-200 hover:bg-white/10 hover:text-white transition-colors text-base" type="button">Final Program/Presentation Schedule</button>
+</div>
+</div><a class="nav-link text-base" href="cmt.html">CMT</a>
+<a class="nav-link text-base" href="speaker-keynote.html">Keynote Speaker</a>
+<a class="nav-link text-base" href="contact.html">Contact Us</a>
+</div>
+<!-- Mobile Menu Button -->
+<div class="lg:hidden">
+<button class="mobile-menu-button inline-flex items-center justify-center p-2 rounded-md text-gray-200 hover:text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white transition-colors" type="button">
+<span class="sr-only">Open main menu</span>
+<svg class="block h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="lg:hidden hidden mobile-menu nav-glass-solid">
+<div class="px-2 pt-2 pb-3 space-y-1">
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200" href="index.html">Home</a>
+<!-- Mobile Committee direct link -->
+<a class="block px-3 py-2 rounded-md text-base font-medium text-white mob-active hover:bg-white/10 hover:text-white transition-colors" href="comm-organizing.html">Committee</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="track-page.html">Tracks</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="dates.html">Important Dates</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="papers-sub.html">Paper Submission</a><a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="register-page.html">Registration</a><div class="relative">
+<button class="mobile-dropdown-button w-full text-left px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors">
+              Program Schedule
+            </button>
+<div class="mobile-dropdown-content hidden pl-4 space-y-1">
+<button class="block px-3 py-2 rounded-md text-sm text-gray-300 hover:bg-white/10 hover:text-white transition-colors" type="button">Tentative Program/Presentation Schedule</button>
+<button class="block px-3 py-2 rounded-md text-sm text-gray-300 hover:bg-white/10 hover:text-white transition-colors" type="button">Final Program/Presentation Schedule</button>
+</div>
+</div><a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="cmt.html">CMT</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="speaker-keynote.html">Keynote Speaker</a>
+<a class="block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:bg-white/10 hover:text-white transition-colors" href="contact.html">Contact Us</a>
+</div>
+</div>
+</nav>
+<script>
+        document.getElementById("menu-btn").addEventListener("click", function () {
+            document.getElementById("menu").classList.toggle("hidden");
+        });
+    </script>
+<div class="max-w-7xl mx-auto px-4 py-16 bg-gray-50">
+<!-- Organizing Committee Section -->
+<div class="text-center mb-20">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Organizing Committee</h2>
+<div class="w-32 h-1 bg-gradient-to-r from-blue-600 to-blue-400 mx-auto mb-12"></div>
+<p class="text-gray-600 max-w-2xl mx-auto text-lg">Our dedicated team working behind the scenes to make IC5’27
+                2027 a success</p>
+</div>
+<!-- Committee Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Chief Patrons -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Chief Patron(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Shri. Anand Prakash, Chairman, Hi-Tech</span>
+</li>
+</ul>
+</div>
+<!-- Patrons -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Patron(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Shri Sunil Saigal, Advisor, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Mr. Ankur Jain, Co-Founder &amp; CBO, Sunstone</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Mr. Ashish Munjal, Co-Founder &amp; CEO, Sunstone</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Mr. Piyush Nangru, Co-Founder &amp; COO, Sunstone</span>
+</li>
+</ul>
+</div>
+<!-- Conference General Chairs -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Conference General Chair(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Pankaj Kumar Mishra, Director, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Mr. Laveen Gidwani, Executive Director, Hi-Tech</span>
+</li>
+</ul>
+</div>
+<!-- Conference Chairs/Convenors -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Conference Chair(s)/Convenor(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Tripti Choudhary, HOD, CSE, Hi-Tech (Secretary)</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Satya Prakash Yadav, CSE (Secretary)</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Saurabh Kumar, Electrical Engineering, IERT, Prayagraj (Secretary)</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Bhasker Sharma, HOD – MCA, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Akansha Sharma, HOD – Management, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Deepak Bhaskar, HOD – Mechanical Engg., Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Aman Srivastava, HOD – Electrical Engg., Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Ekta Tyagi, Program Head, Sunstone, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Pradeep Bhardwaj, HOD – ECE, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Neenu Gupta, HOD – Applied Science &amp; Humanities, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Mr. Sujeet Kumar, Greater Noida College</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Swati Chaudhary, Associate Professor, Applied Science &amp; Humanities, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Amit Pratap Singh, Associate Professor, CSE, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Amar Nath Yadav, Associate Professor, CSE, Hi-Tech</span>
+</li>
+</ul>
+</div>
+<!-- Organizing Chairs -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Organizing Chair(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Technical Chairs -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Technical Chair(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Technical Program Committee -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Technical Program Committee</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Website Committee -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Website Committee(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Dr. Tripti Choudhary, HOD, CSE, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Amar Nath Yadav, Associate Professor, CSE, Hi-Tech</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700">Prof. Amit Pratap Singh, Associate Professor, CSE, Hi-Tech</span>
+</li>
+</ul>
+</div>
+<!-- Publication Chairs -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H15" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Publication Chair(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Conference Treasurer -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Conference Treasurer(s)/Finance Committee</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Publicity Chairs -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Publicity Chair(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Registration Committee -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Registration Committee(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!--Sponsorship & Industry Chairs -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H15" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Social Event Chair(s)</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!--Transport Chairs
+            <div
+                class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                <div class="flex items-center space-x-4 mb-6">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H15" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900">Transport Chair(s)</h3>
+                </div>
+                <ul class="space-y-4">
+
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Mr. M.K Srivastava, CSED</span>
+                    </li>
+
+                    <li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr.Rajkumar, CSED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Mr. Sanjay Kumar, CSED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Anil Kumar Pal, EED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Vivek Patel, EED</span>
+                    </li>
+
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Ankit Verma, ECED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Shivam, ECED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Prince Kumar Singh, ECED</span>
+                    </li>
+                </ul>
+            </div>
+
+
+<!-- Media Chairs
+            <div
+                class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                <div class="flex items-center space-x-4 mb-6">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H15" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900">Media Chair(s)</h3>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Shwet Ketu, CSED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Shantanu Shahi, CSED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Rohit Babu, EED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Alok Kumar Shukla, ECED</span>
+                    </li>
+<li class="flex items-start space-x-3">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+                        <span class="text-gray-700">Dr. Prateek, ECED</span>
+                    </li>
+                </ul>
+            </div>
+      
+<!-- Organizing Members -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H15" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Organizing Members</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<!-- Advisory Committee -->
+<div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+<div class="flex items-center space-x-4 mb-6">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H15" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold text-gray-900">Advisory Committee</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3">
+<span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2"></span>
+<span class="text-gray-700"><em>To be announced</em></span>
+</li>
+</ul>
+</div>
+<script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function () {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+<footer class="bg-gray-900 text-white py-8 agis-standard-footer">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-400 text-sm">Copyright © IC5’27. All Rights Reserved</p>
+<p class="text-gray-400 text-sm mt-4 md:mt-0">Designed and Developed by IC5’27 Organizing Team</p>
+</div>
+</div>
+</footer>
+<script id="AGIS_PAGE_ACTIVE_LINKS">
+(function(){
+  var current=(location.pathname.split('/').pop()||'index.html').split('?')[0];
+  document.querySelectorAll('nav a.nav-link, nav .mobile-menu a').forEach(function(a){
+    var href=(a.getAttribute('href')||'').split('#')[0].split('?')[0];
+    if(href===current){a.classList.add('active');a.setAttribute('aria-current','page');}
+    else {a.classList.remove('active');a.removeAttribute('aria-current');}
+  });
+})();
+</script>
+<script id="AGIS_UNIFIED_FOOTER_LAYOUT">
+(function () {
+    document.body.classList.add('agis-footer-page');
+    var footer = document.querySelector('footer');
+    var footerBottom = document.querySelector('.footer_bottom');
+
+    // Move the footer outside constrained page-content wrappers.
+    // This keeps its background full-width and lets it sit at the viewport
+    // bottom on short pages without using fixed positioning.
+    if (footer) document.body.appendChild(footer);
+    if (footerBottom) document.body.appendChild(footerBottom);
+})();
+</script>
+</div></div></body>
+</html>
