@@ -504,7 +504,7 @@ body.agis-footer-page > .footer_bottom .container {
 </div>
 <div class="ml-3">
 <p class="font-semibold text-gray-800 text-sm leading-snug">Abstract Submission Deadline</p>
-<p class="text-sm font-semibold date-text leading-snug">2 November, 2026</p>
+<p class="text-sm font-semibold date-text leading-snug">25 December, 2026</p>
 </div>
 </li><li class="date-item flex items-start p-2.5 rounded-lg">
 <div class="date-icon flex-shrink-0 p-1.5 rounded-full">
@@ -600,10 +600,10 @@ body.agis-footer-page > .footer_bottom .container {
 <div class="h-1 w-24 bar-anim rounded-full"></div>
 </div>
 </div>
-<div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-start text text-justified">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-stretch text text-justified">
 <!-- Left Column with Content -->
 <div class="lg:col-span-3">
-<div class="prose prose-lg max-w-none glass-card p-6 sm:p-8 reveal">
+<div class="prose prose-lg max-w-none glass-card p-6 sm:p-8 reveal h-full">
 <h2 class="text-3xl font-bold mb-4 grad-text-dark">
                 About the Conference
               </h2>
@@ -621,7 +621,7 @@ body.agis-footer-page > .footer_bottom .container {
 <!-- Right Column with Details Card -->
 <div class="lg:col-span-2 flex flex-col">
 <!-- Acknowledgment section, aligned in the right column -->
-<div class="glass-card p-5 mb-5 reveal">
+<div class="glass-card p-5 mb-5 reveal flex flex-col flex-1">
 <div class="flex items-center mb-6">
 <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
 <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
@@ -630,7 +630,7 @@ body.agis-footer-page > .footer_bottom .container {
 </div>
 <h3 class="text-2xl font-bold text-gray-900">Acknowledgment</h3>
 </div>
-<div class="space-y-6">
+<div class="space-y-6 flex-1 flex flex-col justify-center">
 <div class="p-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition duration-200">
 <p class="text-gray-700">
               The
@@ -641,11 +641,11 @@ body.agis-footer-page > .footer_bottom .container {
 </div>
 </div>
 <!-- Publishing & Indexing Section -->
-<div class="glass-card overflow-hidden reveal">
+<div class="glass-card overflow-hidden reveal flex flex-col flex-1">
 <div class="card-head text-white p-4">
 <h3 class="text-xl font-bold">Publishing &amp; Indexing</h3>
 </div>
-<div class="p-6">
+<div class="p-6 flex-1 flex flex-col justify-center">
 <p class="text-gray-700 mb-6">COPAL Publishing is the designated publishing partner for IC5’27. Publication and proceedings-related details will be announced by the conference organizers.</p>
 <div class="flex flex-col items-center space-y-4">
 <img alt="COPAL Publishing Logo" class="h-16 w-auto" decoding="async" loading="lazy" src="COPAL_PUBLISHING_Logo.avif"/>
@@ -663,29 +663,26 @@ body.agis-footer-page > .footer_bottom .container {
 </div>
 </div>
 </div>
+
 </div>
-<!-- About HIET and NGFCET -->
-<div class="glass-card p-5 mb-5 reveal">
-<div class="flex items-center mb-6">
-<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-</div>
-<h3 class="text-2xl font-bold text-gray-900">About HIET and NGFCET</h3>
-</div>
-<div class="space-y-6">
-<div class="p-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition duration-200">
-<p class="text-gray-700">
-              <b>Hi-Tech Institute of Engineering & Technology (HIET), Ghaziabad,</b> is a premier institution dedicated to academic excellence, innovation, and career-oriented education. Established in 2006, the institute provides a dynamic learning environment supported by experienced faculty, modern infrastructure, and industry-integrated programmes.<br>HIET offers undergraduate and postgraduate programmes in Engineering, Management, and Computer Applications, with a strong focus on emerging technologies such as Artificial Intelligence, Data Science, Machine Learning, Cyber Security, and Computer Science.<br>The institute promotes experiential learning through projects, internships, workshops, research activities, and industry collaborations. Comprehensive training in technical, professional, and employability skills enhances students’ career readiness and overall development. With its commitment to quality education, innovation, leadership development, and social responsibility, HIET strives to nurture competent professionals, innovative thinkers, and responsible citizens capable of contributing effectively to the evolving global workforce.
-              <p> Website: https://www.hiet.org
-              </p>
-        <p>
-        NGF Society, with over six decades of contribution to education, is committed to academic excellence and holistic development.<b>NGF College of Engineering & Technology (NGFCET)</b>, Palwal, Haryana, is an AICTE-approved institution affiliated with J.C. Bose University of Science and Technology, YMCA, Faridabad.
-        <br>The college offers diverse programmes, including B.Tech (Computer Science & Engineering, Artificial Intelligence & Machine Learning, Cyber Security, Mechanical Engineering, Electrical Engineering and Electronics & Communication Engineering), MBA, MCA, BBA, BCA, and other undergraduate programmes. Its academic ecosystem emphasises industry-oriented learning, innovation, research, skill development, entrepreneurship, and career readiness through industry collaborations and placement-focused training.
-        <br>A distinctive community initiative, Radio NGF 90.4 FM, established in 2015–16, promotes education, social awareness, women empowerment, health, and rural development.
-        With modern infrastructure, experiential learning opportunities, and a strong commitment to industry–academia collaboration and social responsibility, NGFCET strives to nurture competent professionals, innovative thinkers, and responsible citizens.
-          <p>Website: https://www.ngfcet.com
-        </p>
+
 </div>
 </div>
+<!-- About HIET and NGFCET (full width) -->
+<div class="glass-card p-6 sm:p-8 mt-6 reveal" id="about-institutes">
+<h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">About HIET and NGFCET</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-justified">
+<div class="p-5 bg-gray-50 rounded-xl text-gray-700 space-y-3">
+<p><b>Hi-Tech Institute of Engineering &amp; Technology (HIET), Ghaziabad,</b> is a premier institution dedicated to academic excellence, innovation, and career-oriented education. Established in 2006, the institute provides a dynamic learning environment supported by experienced faculty, modern infrastructure, and industry-integrated programmes.</p>
+<p>HIET offers undergraduate and postgraduate programmes in Engineering, Management, and Computer Applications, with a strong focus on emerging technologies such as Artificial Intelligence, Data Science, Machine Learning, Cyber Security, and Computer Science.</p>
+<p>The institute promotes experiential learning through projects, internships, workshops, research activities, and industry collaborations. Comprehensive training in technical, professional, and employability skills enhances students’ career readiness and overall development. With its commitment to quality education, innovation, leadership development, and social responsibility, HIET strives to nurture competent professionals, innovative thinkers, and responsible citizens capable of contributing effectively to the evolving global workforce.</p>
+<p>Website: <a class="text-blue-600 underline" href="https://www.hiet.org" target="_blank" rel="noopener">https://www.hiet.org</a></p>
+</div>
+<div class="p-5 bg-gray-50 rounded-xl text-gray-700 space-y-3">
+<p><b>NGF Society,</b> with over six decades of contribution to education, is committed to academic excellence and holistic development. <b>NGF College of Engineering &amp; Technology (NGFCET), Palwal, Haryana,</b> is an AICTE-approved institution affiliated with J.C. Bose University of Science and Technology, YMCA, Faridabad.</p>
+<p>The college offers diverse programmes, including B.Tech (Computer Science &amp; Engineering, Artificial Intelligence &amp; Machine Learning, Cyber Security, Mechanical Engineering, Electrical Engineering and Electronics &amp; Communication Engineering), MBA, MCA, BBA, BCA, and other undergraduate programmes. Its academic ecosystem emphasises industry-oriented learning, innovation, research, skill development, entrepreneurship, and career readiness through industry collaborations and placement-focused training.</p>
+<p>A distinctive community initiative, Radio NGF 90.4 FM, established in 2015–16, promotes education, social awareness, women empowerment, health, and rural development. With modern infrastructure, experiential learning opportunities, and a strong commitment to industry–academia collaboration and social responsibility, NGFCET strives to nurture competent professionals, innovative thinkers, and responsible citizens.</p>
+<p>Website: <a class="text-blue-600 underline" href="https://www.ngfcet.com" target="_blank" rel="noopener">https://www.ngfcet.com</a></p>
 </div>
 </div>
 </div>
@@ -699,6 +696,7 @@ body.agis-footer-page > .footer_bottom .container {
 .pc-h{display:inline-block;background:#0b3a5c;color:#fff;font-weight:700;padding:.3rem .9rem;border-radius:.4rem;margin:1rem 0 .6rem;font-size:1rem}
 .pc-person{display:flex;align-items:center;gap:.9rem;padding:.55rem 0;border-bottom:2px solid #e9b8a8}
 .pc-person img{width:64px;height:64px;border-radius:50%;object-fit:contain;object-position:center;background:#fff;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.18);flex-shrink:0}
+.pc-person .pc-ini{font-size:1.2rem;color:#0b3a5c;width:64px;height:64px;border-radius:50%;background:#e8eef4;color:#0b3a5c;font-weight:700;font-size:1.2rem;display:flex;align-items:center;justify-content:center;margin:0;flex-shrink:0;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .pc-person b{display:block;color:#10243a}.pc-person span{display:block;font-size:.88rem;color:#4b5d70}
 .pc-list{list-style:none;padding:0;margin:0}.pc-list li{padding:.45rem 0 .45rem 1.1rem;position:relative;color:#1f3347;border-bottom:1px solid #e6edf3}
 .pc-list li:before{content:"";position:absolute;left:0;top:1.05rem;width:6px;height:6px;border-radius:50%;background:#d0654a}
@@ -709,18 +707,18 @@ body.agis-footer-page > .footer_bottom .container {
 <div class="pc-wrap">
 <div>
 <div class="pc-h">Chief Patron</div>
-<div class="pc-person"><img src="upimg/patrons/anand.png" alt="Shri. Anand Prakash" loading="lazy" decoding="async"><div><b>Shri. Anand Prakash</b><span>Chairman, Hi-Tech</span></div></div>
+<div class="pc-person"><img src="upimg/patrons/anand.png" alt="Shri. Anand Prakash" loading="lazy" decoding="async"><div><b>Shri. Anand Prakash</b><span>Chairman, Hi-Tech</span></div></div><div class="pc-person"><img src="upimg/patrons/ashwani.png" alt="Mr. Ashwani Parbhakar" loading="lazy" decoding="async"><div><b>Mr. Ashwani Parbhakar</b><span>Chairman, NGFCET</span></div></div>
 <div class="pc-h">Patron(s)</div>
-<div class="pc-person"><img src="upimg/patrons/sunil.png" alt="Shri Sunil Saigal" loading="lazy" decoding="async"><div><b>Shri Sunil Saigal</b><span>Advisor, Hi-Tech</span></div></div><div class="pc-person"><img src="upimg/patrons/ankur.png" alt="Mr. Ankur Jain" loading="lazy" decoding="async"><div><b>Mr. Ankur Jain</b><span>Co-Founder &amp; CBO, Sunstone</span></div></div><div class="pc-person"><img src="upimg/patrons/ashish.png" alt="Mr. Ashish Munjal" loading="lazy" decoding="async"><div><b>Mr. Ashish Munjal</b><span>Co-Founder &amp; CEO, Sunstone</span></div></div><div class="pc-person"><img src="upimg/patrons/piyush.png" alt="Mr. Piyush Nangru" loading="lazy" decoding="async"><div><b>Mr. Piyush Nangru</b><span>Co-Founder &amp; COO, Sunstone</span></div></div>
+<div class="pc-person"><img src="upimg/patrons/sunil.png" alt="Shri Sunil Saigal" loading="lazy" decoding="async"><div><b>Shri Sunil Saigal</b><span>Advisor, Hi-Tech</span></div></div><div class="pc-person"><img src="upimg/patrons/ankur.png" alt="Mr. Ankur Jain" loading="lazy" decoding="async"><div><b>Mr. Ankur Jain</b><span>Co-Founder &amp; CBO, Sunstone</span></div></div><div class="pc-person"><img src="upimg/patrons/ashish.png" alt="Mr. Ashish Munjal" loading="lazy" decoding="async"><div><b>Mr. Ashish Munjal</b><span>Co-Founder &amp; CEO, Sunstone</span></div></div><div class="pc-person"><img src="upimg/patrons/piyush.png" alt="Mr. Piyush Nangru" loading="lazy" decoding="async"><div><b>Mr. Piyush Nangru</b><span>Co-Founder &amp; COO, Sunstone</span></div></div><div class="pc-person"><img src="upimg/patrons/atul.png" alt="Commodore Atul Maini (Retd)" loading="lazy" decoding="async"><div><b>Commodore Atul Maini (Retd)</b><span>Director General, NGFCET</span></div></div>
 <div class="pc-h">General Chair</div>
-<div class="pc-person"><img src="upimg/patrons/laveen.png" alt="Mr. Laveen Gidwani" loading="lazy" decoding="async"><div><b>Mr. Laveen Gidwani</b><span>Executive Director, Hi-Tech</span></div></div>
-<div class="pc-person"><img src="upimg/patrons/pankaj.png" alt="Dr. Pankaj Kumar Mishra" loading="lazy" decoding="async"><div><b>Dr. Pankaj Kumar Mishra</b><span>Director, Hi-Tech</span></div></div>
+<div class="pc-person"><img src="upimg/patrons/pankaj.png" alt="Dr. Pankaj Kumar Mishra" loading="lazy" decoding="async"><div><b>Dr. Pankaj Kumar Mishra</b><span>Director, Hi-Tech</span></div></div><div class="pc-person"><img src="upimg/patrons/laveen.png" alt="Mr. Laveen Gidwani" loading="lazy" decoding="async"><div><b>Mr. Laveen Gidwani</b><span>Executive Director, Hi-Tech</span></div></div><div class="pc-person"><img src="upimg/patrons/kuldeep.png" alt="Dr. Kuldeep Tomar" loading="lazy" decoding="async"><div><b>Dr. Kuldeep Tomar</b><span>Director, NGFCET</span></div></div>
 </div>
 <div>
 <div class="pc-h" style="margin-top:.4rem">Conference Secretaries</div>
 <ul class="pc-list">
 <li>Dr. Tripti Choudhary, HOD, CSE, Hi-Tech</li>
 <li>Dr. Satya Prakash Yadav, CSE</li>
+<li>Dr. Saurabh Kumar, Electrical Engineering, Institute of Engineering and Rural Technology (IERT), Prayagraj</li>
 </ul>
 <div class="pc-h">Conference Convenors</div>
 <ul class="pc-list">
@@ -898,7 +896,7 @@ body.agis-footer-page > .footer_bottom .container {
 <script>(function(){
 var d=document,root=d.documentElement,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,fine=matchMedia("(hover:hover)").matches;
 function T(y,m,dd,end){return end?new Date(y,m-1,dd,23,59,59):new Date(y,m-1,dd,0,0,0)}
-var DL=[{n:"Abstract Submission",t:T(2026,11,2,1),s:"2 November, 2026"},
+var DL=[{n:"Abstract Submission",t:T(2026,12,25,1),s:"25 December, 2026"},
 {n:"Full Paper Submission",t:T(2027,1,11,1),s:"11 January, 2027"},
 {n:"Notification of Paper Acceptance",t:T(2027,2,8,1),s:"8 February, 2027"},
 {n:"Last date of Registration / Camera Ready",t:T(2027,2,15,1),s:"15 February, 2027"},
@@ -915,7 +913,7 @@ if(tk){
   var nx=nextDL(),list=[
     "<b>IC5’27</b> \u2014 International Conference on Cognitive Computing and Contextual Cybernetics, <b>20\u201321 February 2027</b>, Hybrid Mode (Online + Offline)",
     "Organised by <b>Hi-Tech Institute of Engineering &amp; Technology, Ghaziabad</b> and <b>NGF College of Engineering and Technology, Palwal</b>",
-    "Abstract submission: <b>2 November, 2026</b>",
+    "Abstract submission: <b>25 December, 2026</b>",
     "Full paper submission: <b>11 January, 2027</b>",
     "Notification of paper acceptance: <b>8 February, 2027</b>",
     "Last date of registration and camera-ready submission: <b>15 February, 2027</b>",
